@@ -1,0 +1,247 @@
+.timer-layout {
+  grid-template-columns: 1.25fr 1fr;
+  align-items: start;
+}
+
+.timer-main {
+  background: var(--bg-panel);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--line-color);
+  box-shadow: var(--shadow-main);
+  padding: 26px;
+  display: grid;
+  gap: 16px;
+}
+
+.timer-mode {
+  font-family: var(--font-accent);
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+
+.timer-value {
+  font-size: clamp(54px, 12vw, 96px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--brand-strong);
+  justify-self: start;
+  animation: pulseBorder 1.6s ease-out infinite;
+}
+
+.timer-meta {
+  color: var(--text-soft);
+}
+
+.mode-switch {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timer-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timer-side {
+  display: grid;
+  gap: 14px;
+}
+
+.stats-layout,
+.dictionary-layout,
+.calendar-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.kpi-value {
+  font-size: clamp(26px, 4vw, 40px);
+  color: var(--brand-strong);
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.weekly-chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  align-items: end;
+  min-height: 260px;
+}
+
+.day-col {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  grid-template-rows: 160px auto auto;
+}
+
+.day-bar-wrap {
+  width: 100%;
+  max-width: 28px;
+  height: 160px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.day-bar {
+  width: 100%;
+  min-height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--brand) 100%);
+  transition: height 0.35s ease;
+}
+
+.day-col p {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.word-list {
+  display: grid;
+  gap: 10px;
+}
+
+.word-card {
+  border: 1px solid var(--line-color);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.8);
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.word-actions {
+  display: grid;
+  gap: 8px;
+}
+
+.danger-btn {
+  border-color: rgba(178, 47, 47, 0.35);
+  color: #8f2525;
+}
+
+.danger-btn:hover {
+  background: rgba(178, 47, 47, 0.08);
+}
+
+.word-card.is-known {
+  border-color: rgba(47, 158, 110, 0.4);
+  background: rgba(47, 158, 110, 0.1);
+}
+
+.word-card h3 {
+  font-size: 18px;
+}
+
+.word-card p {
+  color: var(--text-soft);
+}
+
+.calendar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calendar-head h2 {
+  text-transform: capitalize;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  font-family: var(--font-accent);
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.day-cell {
+  min-height: 72px;
+  border-radius: 10px;
+  border: 1px solid var(--line-color);
+  background: rgba(255, 255, 255, 0.82);
+  padding: 8px;
+  display: grid;
+  align-content: space-between;
+}
+
+.day-cell.has-deadline {
+  border-color: rgba(255, 138, 91, 0.6);
+  background: rgba(255, 138, 91, 0.16);
+}
+
+.day-cell.is-empty {
+  opacity: 0.34;
+}
+
+.day-badge {
+  justify-self: end;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.deadline-list {
+  display: grid;
+  gap: 10px;
+}
+
+.deadline-card {
+  border: 1px solid var(--line-color);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.86);
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.deadline-card p,
+.deadline-card small {
+  color: var(--text-soft);
+}
+
+@media (max-width: 980px) {
+  .timer-layout,
+  .stats-layout,
+  .dictionary-layout,
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .timer-value {
+    justify-self: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 16px 12px 30px;
+  }
+
+  .surface-block,
+  .timer-main {
+    padding: 16px;
+  }
+
+  .weekly-chart {
+    min-height: 170px;
+  }
+}

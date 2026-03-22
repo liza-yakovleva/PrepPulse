@@ -1,0 +1,24 @@
+:root {
+  --font-main: "Manrope", "Segoe UI", sans-serif;
+  --font-accent: "IBM Plex Mono", monospace;
+
+  --bg-main: #f3efe6;
+  --bg-panel: rgba(255, 255, 255, 0.82);
+  --text-main: #102625;
+  --text-soft: #44605d;
+  --line-color: rgba(16, 38, 37, 0.14);
+
+  --brand: #1d7874;
+  --brand-strong: #145f5c;
+  --accent: #ff8a5b;
+  --accent-soft: #ffd9ca;
+
+  --success: #2f9e6e;
+  --warning: #f5a524;
+
+  --radius-xl: 24px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+
+  --shadow-main: 0 20px 40px rgba(18, 52, 50, 0.15);
+}

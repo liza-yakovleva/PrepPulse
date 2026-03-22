@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrepFlow SPA - Трекер підготовки до іспитів</title>
+    <meta
+      name="description"
+      content="Single Page Application для тайм-менеджменту та прогресу підготовки до вступних іспитів"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/index.css" />
+  </head>
+  <body>
+    <div class="backdrop-pattern" aria-hidden="true"></div>
+
+    <div id="app" class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Лабораторна робота 6</p>
+          <h1 class="brand-title">PrepFlow SPA</h1>
+        </div>
+        <nav id="main-nav" class="main-nav" aria-label="Навігація"></nav>
+      </header>
+
+      <main id="view-root" class="view-root"></main>
+    </div>
+
+    <section id="toast-root" class="toast-root" aria-live="polite"></section>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+.nav-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid var(--line-color);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.nav-link.is-active {
+  background: var(--brand);
+  color: #fff;
+  border-color: var(--brand);
+}
+
+.primary-btn,
+.secondary-btn,
+.ghost-btn {
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-btn {
+  background: var(--brand);
+  color: #fff;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(29, 120, 116, 0.28);
+}
+
+.secondary-btn {
+  border: 1px solid var(--line-color);
+  background: #fff;
+  color: var(--text-main);
+}
+
+.ghost-btn {
+  border: 1px solid rgba(29, 120, 116, 0.2);
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--text-main);
+}
+
+.ghost-btn.is-active {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: rgba(29, 120, 116, 0.1);
+}
+
+.text-field {
+  width: 100%;
+  border: 1px solid var(--line-color);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.text-field:focus {
+  outline: 2px solid rgba(29, 120, 116, 0.35);
+  border-color: var(--brand);
+}
+
+.settings-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.settings-grid label {
+  display: grid;
+  gap: 6px;
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.field-label {
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+.field-hint {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.toast-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  gap: 10px;
+  z-index: 20;
+}
+
+.toast {
+  min-width: 260px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: #1f3f3d;
+  color: #fff;
+  border-left: 4px solid var(--accent);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.progress-card {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--line-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-head h3 {
+  font-size: 15px;
+}
+
+.progress-head p {
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(29, 120, 116, 0.12);
+  overflow: hidden;
+}
+
+.progress-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--brand) 0%, var(--accent) 100%);
+  transition: width 0.4s ease;
+}
+
+.empty-state {
+  color: var(--text-soft);
+  font-style: italic;
+}
